@@ -27,9 +27,7 @@ jobs:
         with:
           node-version: 22.12.0
           cache: npm
-      - name: Regenerate lockfile from package manifest
-        run: npm install --package-lock-only --ignore-scripts --no-audit --no-fund --registry=https://registry.npmjs.org --replace-registry-host=always
-      - name: Emit regenerated lockfile for repository repair
-        run: node -e "process.stdout.write('LOCKFILE_BEGIN\\n' + require('fs').readFileSync('package-lock.json', 'utf8') + '\\nLOCKFILE_END\\n')"
-      - name: Finish lockfile diagnostic
-        run: echo "Generated lockfile captured for repository repair"
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Run automated tests
+        run: npm test
