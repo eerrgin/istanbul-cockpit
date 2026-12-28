@@ -1,5 +1,7 @@
 # Ergin Lab · İstanbul Saha Deneyi 01
 
+**Geliştiren: Ergin Kaplan** · [GitHub @eerrgin](https://github.com/eerrgin) · [Kişisel profil](https://eerrgin.github.io/ergin-kaplan/)
+
 İstanbul için canlı atmosfer kokpiti. Bisiklet ve rota katmanları kaldırıldı. Bu bir navigasyon aracı değildir.
 
 Canlı deney: https://eerrgin.github.io/istanbul-cockpit/
